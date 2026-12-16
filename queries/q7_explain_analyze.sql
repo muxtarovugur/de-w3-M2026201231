@@ -1,4 +1,5 @@
 -- İndeksdən əvvəl:
+DROP INDEX IF EXISTS idx_fact_person_date; DROP INDEX IF EXISTS idx_student_plan;
 EXPLAIN ANALYZE
 SELECT s.branch, d.month, SUM(f.total_amount)
 FROM fact_enrollments f
